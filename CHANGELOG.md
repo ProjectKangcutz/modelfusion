@@ -1,3 +1,4 @@
+- 2026-11-23: dependency notes refreshed for the latest toolchain
 # Changelog
 
 ## v0.137.0 - 2024-02-24
