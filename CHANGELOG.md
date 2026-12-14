@@ -1,3 +1,4 @@
+- 2026-12-14: changelog upkeep: reviewed open issues, nothing actionable
 - 2026-12-07: weekly housekeeping: link check and minor doc edits
 ## v0.2.0 - 2026-11-30
 - Update release: changelog upkeep and link check.
